@@ -10,13 +10,13 @@ Karuzip は、ZIP・7z・RAR などをドラッグ＆ドロップや右クリッ
 
 ## ダウンロード
 
-**→ [最新版をダウンロード](https://github.com/AAAAAnson/karuzip/releases/latest)**（公式サイト・GitHub 配布版 v3.1.0）
+**→ [最新版をダウンロード](https://github.com/AAAAAnson/karuzip/releases/latest)**（公式サイト・GitHub 配布版 v3.2.0）
 
 - 公式サイトから: https://karuzip.com/download/Karuzip-Setup.exe （常に最新版）
 - **Microsoft Store 版**: https://apps.microsoft.com/detail/9N9KD93CM84T
   （Microsoft の署名が付くため **SmartScreen の警告が出ません**。Windows 11 向け。更新の配信時期は公式サイト版と異なるため、ストアの掲載情報をご確認ください）
 
-対応: Windows 11 / 10（64bit）／ 公式サイト・GitHub インストーラ: 14.85 MB（15,576,417 bytes）
+対応: Windows 11 / 10（64bit）／ 公式サイト・GitHub インストーラ: 15.69 MB（16,454,135 bytes）
 
 ### 初回起動時の警告について（SmartScreen）
 
@@ -29,11 +29,11 @@ Karuzip は、ZIP・7z・RAR などをドラッグ＆ドロップや右クリッ
 ご不安な場合は、配布ファイルの SHA-256 ハッシュをご確認ください（各リリースページにも記載しています）:
 
 ```powershell
-Get-FileHash .\Karuzip_3.1.0_x64-setup.exe -Algorithm SHA256
-# 34343C9A6935F34C9B3ED78D19EA894A2396319B48270F0FB09CA2488081FA6A
+Get-FileHash .\Karuzip_3.2.0_x64-setup.exe -Algorithm SHA256
+# 65117E528A7F26660C6F2332639A0B841750BA75B622FF599FD60DC19FCDA68D
 ```
 
-v3.1.0 では、**「澄・間（Sumi-Ma）」デザインへの刷新とダークモード「澄・夜」**（書庫内実画像サムネイル・スペースキー Quick Peek・Mac `__MACOSX` 既定非表示・暗号化完了時の敬語通知コピー）、**「3ステップ以内」の操作刷新**（ホームからの PDF／画像スマートドロップ直通・「画像とPDF」ワークベンチのワンクリック保存と証明写真プリセット・2ステップ圧縮・12文字パスワード自動生成）、および**実用 PDF 軽量化の互換性強化**（ICCBased RGB / Predictor 対応）を追加しました。韓国語正式対応、ローカル AI エージェント／CLI 連携（`karuzip-mcp` 21 ツール※現在公開中の Store 版 2.2 系には非同梱／`karuzip-cli` 13 アクション）、および CAB・ISO を含む 9 形式作成も引き続き利用できます。
+v3.2.0 では、拡張子を変えずに実内容から書庫や分割巻を自動判別し本来の Office 文書やアプリを保護する**スマート解凍とエクスプローラー右クリック「確認して解凍…」**、再起動・フォルダー移動・NAS 再接続をまたぐ**欠巻タスク復元（SHA-256 照合付き）**、検索・ピン留め・メモ・名前変更・`.kzbk` 暗号化バックアップを備えた**本機「解凍パスワード帳」**、完全成功したローカル解凍後に確認してから元ファイルを移せる**安全なごみ箱移動**、および**制御付き最大 2 タスク並列実行・取消隔離**を追加しました。v3.1.0 の「澄・間」デザイン／ダークモード「澄・夜」・画像とPDFワークベンチ・韓国語正式対応・ローカル AI エージェント／CLI 連携（`karuzip-mcp` 21 ツール※Store 版には非同梱／`karuzip-cli` 13 アクション）・9 形式作成も引き続き利用できます。
 
 ## 特長
 
