@@ -10,13 +10,13 @@ Karuzip は Windows 用の無料の解凍・圧縮ソフトです。ZIP・7z・R
 
 ## ダウンロード
 
-**[GitHub 版 v3.3.0 をダウンロード](https://github.com/AAAAAnson/karuzip/releases/tag/v3.3.0)**（Windows 10 / 11、x64）
+**[GitHub 版 v3.3.1 をダウンロード](https://github.com/AAAAAnson/karuzip/releases/tag/v3.3.1)**（Windows 10 / 11、x64）
 
 - [公式サイト](https://karuzip.com/) から [インストーラー](https://karuzip.com/download/Karuzip-Setup.exe) を入手する場合は、サイトの配布バージョンをご確認ください。
 - [Microsoft Store 版](https://apps.microsoft.com/detail/9N9KD93CM84T) は Windows 11 向けです。
   更新は Microsoft Store から届きます。GitHub 版と配信時期が異なる場合があります。
 
-GitHub 版 v3.3.0 のインストーラーは 16.50 MB（17,297,273 バイト）です。
+GitHub 版 v3.3.1 のインストーラーは 16.44 MB（17,237,062 バイト）です。
 
 ### 初回起動時の警告について（SmartScreen）
 
@@ -29,17 +29,15 @@ GitHub 版のインストーラーには Authenticode 署名がないため、�
 PowerShell でファイルを保存したフォルダーを開き、次のコマンドを実行します。
 
 ```powershell
-Get-FileHash .\Karuzip_3.3.0_x64-setup.exe -Algorithm SHA256
-# 253230CFD5064CCA2FD020CEE4EEAB1E0BB5A7AFED853CD51461FE87A9E2A329
+Get-FileHash .\Karuzip_3.3.1_x64-setup.exe -Algorithm SHA256
+# C1D88F70254B38A4F1F7510E92B83372344CF94D13159E47A821B165058ED2A5
 ```
 
-## v3.3.0 の変更点
+## v3.3.1 の変更点
 
-- インストーラーの最初の画面で表示言語を切り替えられます。選択したインストール先とオプションは保持されます。
-- 簡体字中国語、繁体字中国語（台湾）、繁体字中国語（香港・マカオ）に対応しました。
-- 画像や PDF の処理履歴で、処理前後のサイズと増減したバイト数を確認できます。透明な画像の JPEG 変換では、背景色を選んで再試行できます。
-- 設定画面のキーボード操作とスクリーンリーダーの読み上げを改善しました。
-- Windows 10 で ZIP ファイルを右クリックしたときに圧縮を選べない場合がある問題を修正しました。
+同梱の 7-Zip を 26.06 に更新し、XZ の展開処理に関するセキュリティ上の問題に対応しました。設定の変更は不要です。
+
+[7-Zip の変更履歴](https://www.7-zip.org/history.txt) · [過去のリリース](https://github.com/AAAAAnson/karuzip/releases)
 
 ## 特長
 
@@ -80,7 +78,7 @@ Karuzip は解凍・圧縮エンジンとして、以下のソフトウェアを
 
 | 同梱ソフトウェア | ライセンス | ソースコード |
 |---|---|---|
-| **7-Zip 25.01** | 主に GNU LGPL、一部 BSD および unRAR 制限（[全文](licenses/7-Zip-License.txt)／[日本語](licenses/7-Zip-License-ja.txt)） | https://www.7-zip.org/download.html （`7z2501-src.7z`） |
+| **7-Zip 26.06** | 主に GNU LGPL、一部 BSD および unRAR 制限（[全文](licenses/7-Zip-License.txt)／[日本語](licenses/7-Zip-License-ja.txt)） | [7z2606-src.7z](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-src.7z) |
 | **unar / lsar 1.8.1** | GNU LGPL 2.1（[全文](licenses/unar-LGPL-2.1.txt)） | 対応する XADMaster / universal-detector の commit を [licenses/unar-NOTICE.txt](licenses/unar-NOTICE.txt) に記載 |
 | **Foundation.1.0.dll**（Cocotron 由来、unar が使用） | MIT（[全文・来歴](licenses/Foundation-MIT.txt)） | MIT のためソース提供義務なし。判明している来歴は同ファイルに記載 |
 
