@@ -10,13 +10,13 @@ Karuzip は Windows 用の無料の解凍・圧縮ソフトです。ZIP・7z・R
 
 ## ダウンロード
 
-**[GitHub 版 v3.3.1 をダウンロード](https://github.com/AAAAAnson/karuzip/releases/tag/v3.3.1)**（Windows 10 / 11、x64）
+**[GitHub 版 v3.3.2 をダウンロード](https://github.com/AAAAAnson/karuzip/releases/tag/v3.3.2)**（Windows 10 / 11、x64）
 
 - [公式サイト](https://karuzip.com/) から [インストーラー](https://karuzip.com/download/Karuzip-Setup.exe) を入手する場合は、サイトの配布バージョンをご確認ください。
 - [Microsoft Store 版](https://apps.microsoft.com/detail/9N9KD93CM84T) は Windows 11 向けです。
   更新は Microsoft Store から届きます。GitHub 版と配信時期が異なる場合があります。
 
-GitHub 版 v3.3.1 のインストーラーは 16.44 MB（17,237,062 バイト）です。
+GitHub 版 v3.3.2 のインストーラーは 16.43 MB（17,223,276 バイト）です。
 
 ### 初回起動時の警告について（SmartScreen）
 
@@ -29,15 +29,17 @@ GitHub 版のインストーラーには Authenticode 署名がないため、�
 PowerShell でファイルを保存したフォルダーを開き、次のコマンドを実行します。
 
 ```powershell
-Get-FileHash .\Karuzip_3.3.1_x64-setup.exe -Algorithm SHA256
-# C1D88F70254B38A4F1F7510E92B83372344CF94D13159E47A821B165058ED2A5
+Get-FileHash .\Karuzip_3.3.2_x64-setup.exe -Algorithm SHA256
+# D4DE1578E64924567F75F80AAFA530A6D2361F986F1B9FEA38E423F6555132F8
 ```
 
-## v3.3.1 の変更点
+## v3.3.2 の変更点
 
-同梱の 7-Zip を 26.06 に更新し、XZ の展開処理に関するセキュリティ上の問題に対応しました。設定の変更は不要です。
+- 書庫内でフォルダーを選んだ後に一部のファイルを選択から外すと、そのファイルを除いて解凍できるようになりました。
+- 小さなウィンドウでも検索欄の案内と表示切り替えが見えるようにしました。
+- Windows の一部の環境で、初回起動時に専用フォルダーの権限確認が誤って表示される問題を修正しました。
 
-[7-Zip の変更履歴](https://www.7-zip.org/history.txt) · [過去のリリース](https://github.com/AAAAAnson/karuzip/releases)
+[過去のリリース](https://github.com/AAAAAnson/karuzip/releases)
 
 ## 特長
 
